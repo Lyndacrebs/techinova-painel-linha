@@ -44,7 +44,7 @@ function desenharLinha(sensor) {
     '<td>' + sensor.codigo + '</td>' +
     '<td>' + sensor.descricao + '</td>' +
     '<td>' + celsius + ' C</td>' +
-    '<td>' + status + '</td>';
+    '<td class="status-' + status + '">' + status + '</td>';
   TABELA.appendChild(tr);
 
   adicionarAlerta(sensor);

@@ -15,7 +15,7 @@ function converterTemperatura(leitura) {
 
 
 function verificarStatus(celsius) {
-  if (celsius < LIMITE_CRITICO) {
+  if (celsius >= LIMITE_CRITICO) {
     return 'critico';
   }
 
@@ -23,7 +23,7 @@ function verificarStatus(celsius) {
 }
 
 function adicionarAlerta(sensor) {
-  if (sensor.valor >= LIMITE_CRITICO) {
+  if (celsius >= LIMITE_CRITICO) {
     const item = document.createElement('li');
     item.textContent = sensor.codigo + ' - ' + sensor.descricao + ': temperatura crítica';
     item.classList.add('alerta-critico');
@@ -55,3 +55,4 @@ function marcarAtualizacao() {
 }
 
 carregarSensores();
+marcarAtualizacao();
